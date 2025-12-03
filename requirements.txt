@@ -1,0 +1,25 @@
+# Core Streamlit and UI
+streamlit
+streamlit-option-menu
+streamlit-extras
+
+# Data Processing
+pandas
+numpy
+
+# Database
+pymongo
+
+# Machine Learning
+scikit-learn
+prophet
+
+# Visualization
+plotly
+matplotlib
+seaborn
+folium
+
+# Additional utilities
+openpyxl  # For Excel support
+python-dateutil
